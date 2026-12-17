@@ -53,3 +53,4 @@ https://raw.githubusercontent.com/typebinc/public-test-imgs/main/webp/800x800_69
 https://raw.githubusercontent.com/typebinc/public-test-imgs/main/webp/800x800_83kb.webp
 https://raw.githubusercontent.com/typebinc/public-test-imgs/main/webp/800x800_88kb.webp
 https://raw.githubusercontent.com/typebinc/public-test-imgs/main/webp/928x522_65kb.webp
+https://raw.githubusercontent.com/typebinc/public-test-imgs/main/ocr/text_stroke_blur.jpg
